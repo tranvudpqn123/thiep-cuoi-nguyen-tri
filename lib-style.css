@@ -14,8 +14,20 @@
 	backface-visibility: hidden;
 	transform: scale(1.8) rotate(12deg);
 
-	/* opacity: 0; */
-	/* animation: CrossFade 24s infinite; */
+	opacity: 1;
+	animation: CrossFadeSM 24s infinite;
+}
+
+.crossfade .images--lg img {
+	position: absolute;
+	min-width: 100%;
+	height: auto;
+	background: #000;
+	backface-visibility: hidden;
+	transform: scale(1.4) rotate(12deg);
+
+	opacity: 1;
+	animation: CrossFadeLG 24s infinite;
 }
 
 .crossfade .images img:nth-child(3) {
@@ -28,6 +40,28 @@
 
 .crossfade .images img:nth-child(1) {
 	animation-delay: 30s;
+}
+
+@keyframes CrossFadeLG {
+	0% {
+		opacity: 0.1;
+		transform: scale(1.4) rotate(12deg);
+	}
+
+	25% {
+		opacity: 1;
+		transform: scale(1) rotate(0);
+	}
+
+	75% {
+		opacity: 1;
+		transform: scale(1.4) rotate(12deg);
+	}
+
+	100% {
+		opacity: 0;
+		transform: scale(1.4) rotate(6deg);
+	}
 }
 
 @keyframes CrossFadeSM {
@@ -61,9 +95,22 @@
 	top: 0;
 }
 
+.d-none {
+	display: none;
+}
+
 
 
 @media screen and (min-width: 991px) {
+
+	.crossfade .images.images--lg {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100dvw;
+		height: 100dvh;
+		min-height: 600px;
+	}
 	.crossfade .images.images--lg img {
 		display: inline-block;
 		top: inherit;
@@ -83,7 +130,7 @@
 		height: auto;
 		background: #000;
 		backface-visibility: hidden;
-		transform: scale(1.4) rotate(12deg);
+		transform: scale(1.4) rotate(0deg);
 
 		/* opacity: 0; */
 		/* animation: CrossFade 24s infinite; */

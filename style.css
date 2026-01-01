@@ -271,12 +271,12 @@ img {
 }
 
 .main-header__content {
-    padding: 40px;
+    padding: 20px 28px;
     background-color: #0000003C;
     border-radius: 10px;
     border: 1px solid #FFFFFF;
     color: #FFFFFF;
-    margin: 0 16px;
+    margin: 20px 16px;
 }
 
 .heading-title.heading-title--sm {
@@ -286,8 +286,8 @@ img {
 
 .heading-title.heading-title--pr {
     font-weight: 400;
-    font-size: 38px;
-    margin-top: 20px;
+    font-size: 32px;
+    margin-top: 10px;
 }
 
 .main-header__content .time {
@@ -363,7 +363,8 @@ img {
 }
 
 .about .thumbnail__content {
-    bottom: 0;
+    bottom: 0px;
+    transform: translateY(-50%);
     left: 0;
     right: 0;
     padding: 10px 10px 20px 10px;
@@ -753,18 +754,48 @@ img {
 .thankyou .thankyou__desc {
     max-width: 80%;
     margin: 0 auto;
-    font-size: 18px;
+    font-size: 16px;
 }
 
 
 
 /* End :: Thankyou */
 
+@media screen and (min-width: 576px) {
+    .album .item-1 {
+        background-position: center;
+    }
+
+    .album .item-3 {
+        background-position: center -30px;
+    }
+
+    .album .item-7 {
+        background-position: center -40px;
+    }
+
+    .album .item-8 {
+        background-position: center -75px;
+    }
+
+    .about .thumbnail {
+        background-position: center -73px;
+    }
+
+}
+
 @media screen and (min-width: 991px) {
+    .main-header__content {
+        padding: 30px 40px;
+    }
 
     .heading-title.heading-title--pr {
-        font-size: 70px;
-        margin-top: 40px;
+        font-size: 60px;
+        margin-top: 10px;
+    }
+
+    .heading-title.heading-title--pr span {
+        font-size: 50px;
     }
 
     .heading-title.heading-title--sm {
@@ -898,7 +929,7 @@ img {
 
     .thankyou {
         background-image: url(images/_CH_1344_v3.jpg);
-        background-position: 0px -256px;
+        background-position: 0px -100px;
         background-size: cover;
         height: 80dvh;
         min-height: 500px;
@@ -909,4 +940,14 @@ img {
     .thankyou .thankyou__heading {
         font-size: 70px;
     }
+
+    .about .thumbnail__content {
+        bottom: 45px;
+        transform: translateY(0);
+    }
+
+    .thankyou .thankyou__desc {
+        font-size: 18px;
+    }
+
 }
